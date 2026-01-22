@@ -1,0 +1,22 @@
+[package]
+name = "faraday-macro"
+version = "0.1.0"
+authors = ["Martijn Gribnau <garm@ilumeo.com>"]
+edition = "2024"
+license = "MIT OR Apache-2.0"
+description = "Attribute macro crate for the faraday parameterized tests library."
+documentation = "https://docs.rs/crate/faraday-macro"
+repository = "https://github.com/foresterre/faraday"
+readme = "readme.md"
+keywords = ["parameterized", "attribute", "test", "unit-test", "test-case"]
+categories = ["development-tools", "development-tools::testing"]
+rust-version = "1.85"
+
+[lib]
+proc-macro = true
+
+[dependencies]
+greenhouse = "0.1.0"
+proc-macro2 = "1"
+quote = "1"
+syn = { version = "2", features = ["full"] }

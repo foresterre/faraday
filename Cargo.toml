@@ -1,0 +1,20 @@
+[package]
+name = "faraday"
+description = "Parameterized test case library for Rust ⚡️"
+authors = ["Martijn Gribnau <garm@ilumeo.com>"]
+version = "0.1.0"
+license = "MIT OR Apache-2.0"
+edition = "2024"
+documentation = "https://docs.rs/crate/faraday"
+repository = "https://github.com/foresterre/faraday"
+readme = "README.md"
+keywords = ["parameterized", "parametrized", "test", "unit-test", "test-case"]
+categories = ["development-tools", "development-tools::testing"]
+rust-version = "1.85"
+
+[dependencies]
+faraday-macro = { path = "faraday-macro", version = "0.1.0" }
+
+[workspace]
+members = ["faraday-macro"]
+exclude = ["faraday-tests-integration", "faraday-tests-ui"]

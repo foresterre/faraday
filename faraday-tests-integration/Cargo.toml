@@ -1,0 +1,12 @@
+[package]
+name = "faraday-integration-tests"
+version = "0.1.0-tests"
+license = "MIT OR Apache-2.0"
+edition = "2024"
+publish = false
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+faraday = { path = "../" }
+tokio = { version = "1", features = ["full", "test-util"] }
